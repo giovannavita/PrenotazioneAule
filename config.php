@@ -22,8 +22,8 @@ define('GOOGLE_CALLBACK_URL', BASE_URL . '/auth_callback.php');
 // ---------- Database (MySQL su XAMPP) ----------
 define('DB_HOST', 'localhost');
 define('DB_NAME', 'prenotazione_aule');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+define('DB_USER', 'showbiz');
+define('DB_PASS', 'showbiz');
 
 // Admin whitelist (array)
 define('ADMIN_EMAILS', json_encode([
