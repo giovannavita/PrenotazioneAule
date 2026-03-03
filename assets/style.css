@@ -317,6 +317,7 @@ body{
   background: rgba(37,99,235,.06);
   border-radius: 14px;
   padding: 14px 14px;
+  margin: 18px 0;
 }
 .notice h3{ margin:0 0 6px; font-size: 15px; }
 .notice p{ margin:0 0 6px; }
@@ -441,3 +442,44 @@ label {
 .form-row {
   margin-bottom: 14px;
 }
+
+/* =========================
+   CARD SLOT PRENOTAZIONE
+========================= */
+    .aula-cards { display: flex; flex-wrap: wrap; gap: 12px; margin: 18px 0; }
+    .aula-card {
+        flex: 1 1 180px;
+        min-width: 180px;
+        background: #f8fafc;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 18px 12px;
+        text-align: center;
+        cursor: pointer;
+        transition: box-shadow .15s, background .15s;
+        box-shadow: 0 2px 8px rgba(15,23,42,.04);
+        font-size: 15px;
+        position: relative;
+    }
+    .aula-card.booked {
+        background: #e5e7eb;
+        color: #a1a1aa;
+        cursor: not-allowed;
+        border-style: dashed;
+    }
+    .aula-card.selected {
+        border: 2px solid var(--accent);
+        background: #e0edff;
+        color: var(--accent);
+    }
+    .aula-card .aula-title { font-weight: bold; font-size: 16px; }
+    .aula-card .aula-desc { font-size: 13px; color: var(--muted); margin-top: 4px; }
+    .aula-card .aula-status { font-size: 12px; margin-top: 8px; }
+    .aula-card .aula-status.booked { color: #b91c1c; }
+    .aula-card .aula-status.free { color: #22c55e; }
+    .aula-card .aula-status.mine { color: #2563eb; }
+    .aula-card:focus { box-shadow: 0 0 0 2px var(--accent); }
+    .aula-card:not(.booked):hover { background: #f0f6ff; }
+    .aula-card:not(.booked):active { background: #e0edff; }
+    .aula-card.selected .aula-btn { display: block; margin-top: 10px; }
+    .aula-form { margin-top: 18px; }
