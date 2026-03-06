@@ -483,3 +483,27 @@ label {
     .aula-card:not(.booked):active { background: #e0edff; }
     .aula-card.selected .aula-btn { display: block; margin-top: 10px; }
     .aula-form { margin-top: 18px; }
+
+/* =========================
+   PAGINA MIE PRENOTAZIONI
+========================= */
+.bookings-list { margin: 24px 0; }
+.booking-card {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(15,23,42,.04);
+    margin-bottom: 18px;
+    padding: 18px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.booking-header { font-weight: bold; font-size: 16px; }
+.booking-meta { color: var(--muted); font-size: 13px; }
+.booking-actions { margin-top: 8px; }
+.btn.danger {
+    border-color: rgba(239,68,68,.35);
+    background: rgba(239,68,68,.10);
+    color: #b91c1c;
+}
